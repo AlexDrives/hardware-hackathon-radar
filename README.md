@@ -82,6 +82,7 @@ hardware-hackathon-radar/
 │   ├── d-robotics-2026.md             # 地瓜 2026：评委拆解、RDK 算力边界与端云架构
 │   ├── makemit-and-benchmarks.md      # MakeMIT 2026 开源成品拆解与 48h 工程铁律
 REDACTED_PRIVATE_PROPOSAL_REFERENCE
+REDACTED_PRIVATE_PROPOSAL_REFERENCE
 └── scripts/
     └── validate_data.py               # 零依赖 JSON 校验脚本（CI 自动运行）
 ```
@@ -90,6 +91,7 @@ REDACTED_PRIVATE_PROPOSAL_REFERENCE
 | :--- | :--- |
 | 准备打 **地瓜机器人黑客松 2026**，理清 RDK X5 边界与评委口味 | 📄 [`docs/d-robotics-2026.md`](docs/d-robotics-2026.md) |
 | 找 **MakeMIT / Build18 / Reality Hack** 的代表成品拆解与工程铁律 | 📄 [`docs/makemit-and-benchmarks.md`](docs/makemit-and-benchmarks.md) |
+REDACTED_PRIVATE_PROPOSAL_REFERENCE
 REDACTED_PRIVATE_PROPOSAL_REFERENCE
 
 ---
