@@ -1,6 +1,6 @@
 # AGENTS.md — Continuation Protocol for AI Research Agents
 
-This repository is an open, structured knowledge base tracking **hardware, robotics, and embodied HMI hackathons** (domestic and international), along with product/engineering design notes.
+This repository is an open, structured knowledge base tracking **hardware, robotics, and embodied-computing events** (domestic and international), along with public event retrospectives.
 
 If you are an AI agent asked to expand, verify, or update this repository, follow the rules below.
 
@@ -8,6 +8,7 @@ If you are an AI agent asked to expand, verify, or update this repository, follo
 1. **Always check the current date before judging deadlines.** Never assume a hackathon is "open" or "upcoming" from training memory.
 2. **Verify every URL and date directly** against official pages, GitHub repositories, or official announcements. If a page cannot be fetched (e.g., HTTP 403 / SPA without SSR / DNS failure), explicitly mark the field as `unverified` or record the last confirmed state—do not guess.
 3. **Never fabricate hardware quotas, GPU VRAM allocations, or scoring rubrics** when organizers have not published them publicly. Clearly separate official facts from engineering assumptions.
+4. **Treat this as a public, event-only repository.** Do not add unpublished project concepts, private application drafts, personal data, private repository links, credentials, or non-public sponsor information. Public case studies must point to material released by the project authors or event organizers.
 
 ## 2. Repository Structure
 - `README.md`: Human-facing overview, currently-open radar table, categorized hackathon index, and quick links.
@@ -15,8 +16,7 @@ If you are an AI agent asked to expand, verify, or update this repository, follo
 - `data/hackathons.json`: Canonical machine-readable dataset. Update this file first whenever adding or refreshing events, then sync `README.md`.
 - `scripts/validate_data.py`: Zero-dependency schema & enum validator (runs automatically in GitHub Actions). Always run `python scripts/validate_data.py` before committing.
 - `docs/d-robotics-2026.md`: Deep dive on the 2026 D-Robotics Hackathon (hardware limits, judge profile, edge-cloud split).
-- `docs/makemit-and-benchmarks.md`: Benchmark analysis of MakeMIT, Build18, MIT Reality Hack, and similar prestigious hardware hackathons.
-REDACTED_PRIVATE_PROPOSAL_REFERENCE
+- `docs/makemit-and-benchmarks.md`: Public case studies from past hardware hackathons.
 
 ## 3. `data/hackathons.json` Schema
 Each entry in `events` must preserve the following fields:
@@ -41,7 +41,7 @@ Each entry in `events` must preserve the following fields:
 - For Chinese domestic events (e.g., `hackathon.d-robotics.cc`), official signup links are sometimes published via WeChat Official Accounts or partner communities even when the landing page button shows loading/placeholder text.
 
 ## 5. Research Backlog (Good Next Tasks for Agents)
-- [ ] Verify the actual registration form URL / WeChat QR entry for `d-robotics-2026` before `2026-11-30`.
-- [ ] Pull specific winning hardware project case studies from `Build18 Garage` (`https://www.build18.org/garage`) and `MIT Reality Hack` Devpost/GitHub archives.
-- [ ] Track European & Asian university hardware makeathons (ETH Zurich, UnternehmerTUM Makeathon, SUTD/NUS, Tsinghua/SJTU/HKUST XbotPark camps).
-- [ ] Add a `projects/` or `case-studies/` index linking open-source hardware hackathon repos with BOMs and FSM architectures.
+- [ ] Recheck December and January deadlines before they close, especially Robotics' First Exam, RoboSG, Hack&Roll, and international robot competitions.
+- [ ] Check whether Hack&Roll and UTRA publish confirmed application windows and whether listed hardware is actually available to participants.
+- [ ] Track new 2027 event announcements in Europe and Asia, keeping eligibility `unverified` when organizers do not state country rules.
+- [ ] Add a `case-studies/` index linking publicly released hardware project repositories with BOMs and architecture notes.

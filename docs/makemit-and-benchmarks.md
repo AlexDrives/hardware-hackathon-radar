@@ -1,4 +1,4 @@
-REDACTED_PRIVATE_PROPOSAL_REFERENCE
+[← 返回总览雷达](../README.md) · [查看 2026 地瓜赛事调研](d-robotics-2026.md)
 
 # MakeMIT 与全球顶级硬件黑客松拆解（灵感与工程铁律）
 

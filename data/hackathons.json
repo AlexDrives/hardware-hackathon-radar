@@ -1,47 +1,61 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-11-19",
+  "last_updated": "2026-12-16",
   "events": [
     {
       "id": "d-robotics-2026",
       "name": "地瓜机器人黑客松 2026 (D-Robotics Hackathon 2026)",
       "region": "China",
       "format": "in-person",
-      "category": ["robotics", "hardware", "edge-ai", "hmi"],
+      "category": [
+        "robotics",
+        "hardware",
+        "edge-ai",
+        "hmi"
+      ],
       "url": "https://hackathon.d-robotics.cc/",
       "location": "Shanghai Zhangjiang Science Hall (上海张江科学会堂)",
       "event_dates": "2026-12-05 to 2026-12-07",
       "registration_window": "2026-10-01 to 2026-11-30",
-      "registration_status": "open",
+      "registration_status": "ended",
       "eligibility": "Open to hardware/software/product/design builders; solo signup supported (teams of 2-4); in-person attendance required; domestic travel, meals, and lodging covered after admission.",
       "hardware_or_stack": "D-Robotics RDK (X5 / S100 / S600) as core compute platform; on-site robots (humanoids, quadrupeds, arms/hands), Orbbec depth cameras, Feetech servos, 3D printing/PCB, Baidu AI Cloud & Qoder/WorkBuddy tools.",
       "prize_pool": "300,000 RMB (MVP 120k, 1st 50k, 2nd 30k x2, 3rd 10k x5, Popularity 20k)",
-      "last_verified": "2026-11-19",
-      "notes": "Theme is open. Web signup button displayed '报名时间加载中' during checks; verify actual registration form via D-Robotics official WeChat or partner channels before 2026-11-30."
+      "last_verified": "2026-12-16",
+      "notes": "Event ran 2026-12-05 to 2026-12-07. The 2026 edition has ended."
     },
     {
       "id": "oshwhub-seventh-2026",
       "name": "造点“硬”的 · 创出“七”迹 (立创开源七周年硬件赛)",
       "region": "China",
       "format": "online",
-      "category": ["hardware", "pcb", "open-hardware"],
+      "category": [
+        "hardware",
+        "pcb",
+        "open-hardware"
+      ],
       "url": "https://oshwhub.com/activities/seventh",
       "location": "Online (OSHWHub)",
       "event_dates": "2026-09-22 to 2026-11-25",
       "registration_window": "2026-09-22 to 2026-11-24",
-      "registration_status": "open",
+      "registration_status": "ended",
       "eligibility": "Open to hardware makers; must use EasyEDA Pro (嘉立创EDA专业版) and include circuits + 7th-anniversary logo; open-source submission required.",
       "hardware_or_stack": "EasyEDA Pro PCB design, 3D shell, open-source hardware.",
       "prize_pool": "Component/PCB/3D-printing vouchers, custom mechanical keyboards, JLC Beans",
-      "last_verified": "2026-11-19",
-      "notes": "Registration closes 2026-11-24; project submission closes 2026-11-25."
+      "last_verified": "2026-12-16",
+      "notes": "Registration and project submission closed in November 2026."
     },
     {
       "id": "oshwhub-bk7258-2026",
       "name": "BK7258 无限智造挑战赛 (立创 × 博通集成 BEKEN)",
       "region": "China",
       "format": "online",
-      "category": ["hardware", "iot", "aiot", "pcb"],
+      "category": [
+        "hardware",
+        "iot",
+        "aiot",
+        "pcb"
+      ],
       "url": "https://oshwhub.com/activities/bk7258",
       "location": "Online (OSHWHub)",
       "event_dates": "2026-11-10 to 2026-12-31",
@@ -50,134 +64,169 @@
       "eligibility": "Open to developers/makers; original hardware project based on BK7258 module using EasyEDA Pro.",
       "hardware_or_stack": "BEKEN BK7258 module + EasyEDA Pro PCB; schematic/PCB completion qualifies for module/PCB/component/3D-print coupons.",
       "prize_pool": "Up to 2,000 RMB JD E-cards + component/PCB vouchers",
-      "last_verified": "2026-11-19",
-      "notes": "Asynchronous online hardware build contest open through year-end."
+      "last_verified": "2026-12-16",
+      "notes": "Online hardware contest listed through 2026-12-31. Eligibility and prizes are described on the organizer page."
     },
     {
       "id": "ugreen-ai-nas-2026",
       "name": "绿联 AI NAS 黑客松 (Skills 生态共创计划)",
       "region": "China",
       "format": "online",
-      "category": ["ai-agent", "edge-storage", "software-hardware"],
+      "category": [
+        "ai-agent",
+        "edge-storage",
+        "software-hardware"
+      ],
       "url": "https://hackathon.ugnas.com/",
       "location": "Online (finalist remote NAS verification; Jan 9 offline awards)",
       "event_dates": "2026-11-09 to 2027-01-09 (first-round submission 2026-12-07)",
       "registration_window": "2026-11-09 to 2026-12-07",
-      "registration_status": "open",
+      "registration_status": "closed",
       "eligibility": "Solo or team; no prior NAS purchase required; top 25 finalists get remote AI NAS access Dec 13-17.",
       "hardware_or_stack": "UGREEN AI NAS + Skills Hub",
       "prize_pool": "34,000 RMB + UGREEN AI NAS iDX6011 Pro",
-      "last_verified": "2026-11-19",
-      "notes": "Good async alternative if unable to travel to Shanghai on Dec 5-7."
+      "last_verified": "2026-12-16",
+      "notes": "The first-round submission window closed 2026-12-07. The event and award activities continue into January 2027."
     },
     {
       "id": "hackster-au-2027",
       "name": "Build the Autodesk University 2027 Product",
       "region": "Global",
       "format": "online",
-      "category": ["hardware", "wearables", "product-design", "edge-ai"],
+      "category": [
+        "hardware",
+        "wearables",
+        "product-design",
+        "edge-ai"
+      ],
       "url": "https://www.hackster.io/contests/autodesk-university-2027-product",
       "location": "Online (Hackster.io)",
-      "event_dates": "Open until 2026-12-21",
-      "registration_window": "Open until 2026-12-21",
+      "event_dates": "Submission deadline 2026-12-20 23:59 PT",
+      "registration_window": "Entry deadline 2026-12-20 23:59 PT (2026-12-21 15:59 China Standard Time).",
       "registration_status": "open",
-      "eligibility": "Global hardware builders (subject to official contest rules).",
+      "eligibility": "The contest rules list eligible countries and exclude mainland China. Entry closes 2026-12-20 23:59 PT (2026-12-21 15:59 China Standard Time).",
       "hardware_or_stack": "Autodesk Fusion, Arduino UNO Q (4G), PCBWay ($300 prototyping grant for selected hardware applicants).",
       "prize_pool": "$1,000 + Fusion license + winning product manufactured (~750 units for AU 2027)",
-      "last_verified": "2026-11-19",
-      "notes": "Strong product-narrative focus: handheld/wearable smart accessory."
+      "last_verified": "2026-12-16",
+      "notes": "Requires Arduino UNO Q and Autodesk Fusion project files. The rules exclude mainland China."
     },
     {
       "id": "hackster-emotion-in-motion",
       "name": "Emotion in Motion (Arduino & Renesas)",
       "region": "Global",
       "format": "online",
-      "category": ["robotics", "hmi", "hardware", "affective-computing"],
+      "category": [
+        "robotics",
+        "hmi",
+        "hardware",
+        "affective-computing"
+      ],
       "url": "https://www.hackster.io/contests/emotion-in-motion",
       "location": "Online (Hackster.io)",
-      "event_dates": "Open until 2027-06-28",
-      "registration_window": "Open until 2027-06-28",
+      "event_dates": "Submission deadline 2027-06-27 23:59 PT",
+      "registration_window": "Project deadline 2027-06-27 23:59 PT; free-board request deadline 2027-01-10 23:59 PT.",
       "registration_status": "open",
-      "eligibility": "Global makers and students (500 Arduino UNO R4 WiFi boards given away).",
+      "eligibility": "Age 18+ or age of majority. China is not listed among excluded countries in the contest rules.",
       "hardware_or_stack": "Arduino UNO R4 WiFi (Renesas RA4M1 + ESP32-S3 + 12x8 LED matrix)",
       "prize_pool": "$5,000 (1st), $2,500 (2nd), $1,500 (3rd), plus category awards",
-      "last_verified": "2026-11-19",
-      "notes": "Directly aligned with 'humanizing hardware' (emotion + fine motion)."
+      "last_verified": "2026-12-16",
+      "notes": "Arduino UNO R4 WiFi is required for judged entries. Free-board requests close 2027-01-10."
     },
     {
       "id": "hackster-infineon-boss-battle",
       "name": "Infineon Boss Battle in the AI Arena",
       "region": "Global",
       "format": "online",
-      "category": ["edge-ai", "hardware", "mcu"],
+      "category": [
+        "edge-ai",
+        "hardware",
+        "mcu"
+      ],
       "url": "https://www.hackster.io/contests/infineon-boss-battle",
       "location": "Online (Hackster.io)",
-      "event_dates": "Open until 2027-01-04",
-      "registration_window": "Open until 2027-01-04",
+      "event_dates": "Submission deadline 2027-01-03 23:59 PT",
+      "registration_window": "Submission deadline 2027-01-03 23:59 PT.",
       "registration_status": "open",
-      "eligibility": "Global developers (free kit giveaway already completed; low-cost kit available to purchase).",
+      "eligibility": "Contest rules list eligible countries and exclude mainland China. Age 18+ or age of majority.",
       "hardware_or_stack": "Infineon PSOC Edge E84 AI Kit + ModusToolbox + DEEPCRAFT Studio",
       "prize_pool": "See official Hackster prizes tab",
-      "last_verified": "2026-11-19",
-      "notes": "Focuses on on-device voice/radar-gesture cyberpunk edge AI."
+      "last_verified": "2026-12-16",
+      "notes": "The free kit giveaway has ended. A PSOC Edge E84 kit is required and may be purchased. Do not label this contest globally eligible for mainland China."
     },
     {
       "id": "agentware-2026",
       "name": "Agentware: AI Agent Hackathon (Hackathon Raptors)",
       "region": "Global",
       "format": "online",
-      "category": ["ai-agent", "automation", "safety"],
+      "category": [
+        "ai-agent",
+        "automation",
+        "safety"
+      ],
       "url": "https://agentwarehack.com/",
       "location": "Online (Discord)",
       "event_dates": "2026-11-27 to 2026-11-30",
       "registration_window": "Open prior to 2026-11-27 kickoff via Discord",
-      "registration_status": "open",
+      "registration_status": "ended",
       "eligibility": "Teams of 1-4 globally; open-source OSI license; new code only during 72h.",
       "hardware_or_stack": "Software / AI agents (any stack, voice/screen/MCP/webhooks; evaluated on unattended runs & Trap Pack prompt-injection safety).",
       "prize_pool": "$1,800 cash pool + cloud/API credits",
-      "last_verified": "2026-11-19",
-      "notes": "Software-only (not hardware), strong emphasis on agent reliability and guardrails."
+      "last_verified": "2026-12-16",
+      "notes": "The 2026 event ran 2026-11-27 to 2026-11-30 and has ended."
     },
     {
-      "id": "mit-reality-hack-2027",
-      "name": "MIT Reality Hack 2027",
+      "id": "mit-reality-hack-2026",
+      "name": "MIT Reality Hack 2026",
       "region": "North America",
       "format": "in-person",
-      "category": ["xr", "spatial-computing", "hardware", "hmi"],
+      "category": [
+        "xr",
+        "spatial-computing",
+        "hardware",
+        "hmi"
+      ],
       "url": "https://www.realityhackatmit.com/",
       "location": "Cambridge, MA (MIT)",
-      "event_dates": "2027-01-28 to 2027-02-01",
-      "registration_window": "Applications open 2026-11-20",
-      "registration_status": "opening_soon",
+      "event_dates": "2026-01-29 to 2026-02-02",
+      "registration_window": "2026 edition ended; 2027 dates and application window not announced on the official site.",
+      "registration_status": "ended",
       "eligibility": "Global applicants (engineers, designers, storytellers, artists); selective admission.",
       "hardware_or_stack": "XR headsets, wearables, sensors, edge AI (Meta, Qualcomm, Google DeepMind sponsored in 2026).",
       "prize_pool": "Multiple sponsor & grand prize tracks",
-      "last_verified": "2026-11-19",
-      "notes": "Also runs hybrid 'Reality Hack at AWE' in May/June 2027. Premier benchmark for experiential HMI storytelling."
+      "last_verified": "2026-12-16",
+      "notes": "The official site currently documents the 2026 edition. Do not infer a 2027 event date."
     },
     {
       "id": "treehacks-2027",
       "name": "TreeHacks 2027 (Stanford)",
       "region": "North America",
       "format": "in-person",
-      "category": ["general", "hardware", "ai"],
+      "category": [
+        "general",
+        "hardware",
+        "ai"
+      ],
       "url": "https://treehacks.com/",
       "location": "Stanford, CA",
       "event_dates": "2027-02-12 to 2027-02-14",
-      "registration_window": "Open now (trunk.treehacks.com)",
+      "registration_window": "Application portal open; deadline not shown publicly.",
       "registration_status": "open",
-      "eligibility": "University students (food and travel support noted on site).",
-      "hardware_or_stack": "36h hackathon, 8 main tracks, hardware/AI supported.",
+      "eligibility": "Current undergraduate and graduate students. The organizer invites applicants worldwide; admission is selective.",
+      "hardware_or_stack": "36-hour general hackathon with an AI Edge track. Hardware access is not guaranteed. Travel and food support are available to admitted hackers, subject to regional limits.",
       "prize_pool": "$1M+ total prize pool (historically listed on site)",
-      "last_verified": "2026-11-19",
-      "notes": "Flagship Stanford hackathon; login required to check exact closing deadline."
+      "last_verified": "2026-12-16",
+      "notes": "In-person at Stanford. The official site currently displays Apply Now."
     },
     {
       "id": "build18-cmu-2027",
       "name": "Build18 (CMU ECE Hardware Hackathon)",
       "region": "North America",
       "format": "in-person",
-      "category": ["hardware", "robotics", "freestyle"],
+      "category": [
+        "hardware",
+        "robotics",
+        "freestyle"
+      ],
       "url": "https://www.build18.org/",
       "location": "Pittsburgh, PA (Carnegie Mellon University)",
       "event_dates": "January 2027 (first week of spring semester)",
@@ -194,24 +243,31 @@
       "name": "MakeUofT (University of Toronto)",
       "region": "North America",
       "format": "in-person",
-      "category": ["hardware", "makeathon"],
+      "category": [
+        "hardware",
+        "makeathon"
+      ],
       "url": "https://makeuoft.ca/",
       "location": "Toronto, Canada",
-      "event_dates": "TBD 2027 (2026 edition ran in Feb)",
-      "registration_window": "Interest form open; formal applications not yet open",
-      "registration_status": "interest_only",
-      "eligibility": "Students (beginners to veterans); 2-4 per team.",
-      "hardware_or_stack": "On-site hardware signout inventory & 3D printing.",
+      "event_dates": "2027-02-13 to 2027-02-14",
+      "registration_window": "Applications open through 2027-01-28 23:59 ET; rolling review.",
+      "registration_status": "open",
+      "eligibility": "Post-secondary students age 17+. The official page does not explicitly state international eligibility.",
+      "hardware_or_stack": "Accepted participants who RSVP may borrow components. Mentors are available during the event.",
       "prize_pool": "TBD",
-      "last_verified": "2026-11-19",
-      "notes": "Canada's largest hardware makeathon; 24-hour weekend sprint format."
+      "last_verified": "2026-12-16",
+      "notes": "In-person at University of Toronto. Applications are open, but verify international eligibility."
     },
     {
       "id": "makemit",
       "name": "MakeMIT",
       "region": "North America",
       "format": "in-person",
-      "category": ["hardware", "robotics", "makeathon"],
+      "category": [
+        "hardware",
+        "robotics",
+        "makeathon"
+      ],
       "url": "https://makemit.org/",
       "location": "Cambridge, MA (MIT)",
       "event_dates": "Annual spring semester (2026 edition partnered with Harvard)",
@@ -228,7 +284,11 @@
       "name": "MakeHarvard",
       "region": "North America",
       "format": "in-person",
-      "category": ["hardware", "engineering", "makeathon"],
+      "category": [
+        "hardware",
+        "engineering",
+        "makeathon"
+      ],
       "url": "https://makeharvard.io/",
       "location": "Allston, MA (Harvard SEC)",
       "event_dates": "Site currently shows 2025-02-08 to 2025-02-09; 2026 collaborated with MakeMIT",
@@ -245,7 +305,12 @@
       "name": "AdventureX (杭州青年黑客松)",
       "region": "China",
       "format": "in-person",
-      "category": ["general", "hardware", "ai", "creative"],
+      "category": [
+        "general",
+        "hardware",
+        "ai",
+        "creative"
+      ],
       "url": "https://www.adventure-x.cn/zh/",
       "location": "Hangzhou, China",
       "event_dates": "Every July (72h); 2026 edition already concluded",
@@ -254,15 +319,19 @@
       "eligibility": "Open to young builders globally regardless of degree; travel/lodging subsidies available.",
       "hardware_or_stack": "72h free-form creation; 2026 partners included Rokid, Insta360, Agibot, Galaxea.",
       "prize_pool": "1,000,000+ RMB (2025 reference on official site)",
-      "last_verified": "2026-11-19",
-      "notes": "Official documentary for 2026 released 2026-11-07; also listed as a community partner for D-Robotics 2026."
+      "last_verified": "2026-12-16",
+      "notes": "The 2026 edition has ended. No 2027 application window was found."
     },
     {
       "id": "hackaday-supercon-prize",
       "name": "Hackaday Supercon & Hackaday Prize",
       "region": "Global",
       "format": "hybrid",
-      "category": ["open-hardware", "badge-hacking", "social-impact"],
+      "category": [
+        "open-hardware",
+        "badge-hacking",
+        "social-impact"
+      ],
       "url": "https://hackaday.io/superconference/",
       "location": "Pasadena, CA (Supercon) / Online (Prize)",
       "event_dates": "Supercon 2026 ran 2026-11-06 to 2026-11-08; Prize site shows 2023 edition",
@@ -271,32 +340,40 @@
       "eligibility": "Global open-source hardware community.",
       "hardware_or_stack": "Custom PCBs, conference badge hacking, assistive tech, green hardware.",
       "prize_pool": "Historical Prize grand prize $50,000 (2023)",
-      "last_verified": "2026-11-19",
-      "notes": "Worth studying past Prize finalists for authentic problem-first hardware narratives."
+      "last_verified": "2026-12-16",
+      "notes": "Supercon 2026 has ended. The official Hackaday Prize page still points to an older edition; no 2027 contest was verified."
     },
     {
       "id": "hack-kstate-2026",
       "name": "Hack K-State (Hack Cats) 2026",
       "region": "North America",
       "format": "in-person",
-      "category": ["general", "hardware", "mlh"],
+      "category": [
+        "general",
+        "hardware",
+        "mlh"
+      ],
       "url": "https://hackkstate.tech/",
       "location": "Manhattan, KS (Kansas State University)",
       "event_dates": "2026-12-04 to 2026-12-06",
       "registration_window": "Open as of 2026-11-19",
-      "registration_status": "open",
+      "registration_status": "ended",
       "eligibility": "US high school, undergraduate, and graduate students.",
       "hardware_or_stack": "36h MLH event; free hardware/smart devices available on site.",
       "prize_pool": "Unspecified",
-      "last_verified": "2026-11-19",
-      "notes": "Listed on MLH 2027 season schedule."
+      "last_verified": "2026-12-16",
+      "notes": "The 2026 event ran 2026-12-04 to 2026-12-06 and has ended."
     },
     {
       "id": "xbotpark",
       "name": "XbotPark (松山湖机器人基地 / 深圳科创学院体系)",
       "region": "China",
       "format": "in-person",
-      "category": ["robotics", "hardware-startup", "incubation"],
+      "category": [
+        "robotics",
+        "hardware-startup",
+        "incubation"
+      ],
       "url": "https://www.xbotpark.com/",
       "location": "Dongguan Songshan Lake / Shenzhen / Ningbo / Changzhou",
       "event_dates": "Rolling camps & incubation intake",
@@ -307,6 +384,333 @@
       "prize_pool": "Incubation & venture funding",
       "last_verified": "2026-11-19",
       "notes": "Not a weekend hackathon, but its product-definition philosophy directly shapes D-Robotics judging (e.g., judge Yu Ying)."
+    },
+    {
+      "id": "robotics-first-exam-2027",
+      "name": "Robotics' First Exam",
+      "region": "Global",
+      "format": "hybrid",
+      "category": [
+        "robotics",
+        "hardware",
+        "embodied-ai",
+        "robot-manipulation"
+      ],
+      "url": "https://roboticsfirstexam.com/",
+      "location": "San Francisco, CA; remote code submissions also accepted",
+      "event_dates": "2027-01-22 to 2027-01-24",
+      "registration_window": "Applications and track proposals due 2026-12-22.",
+      "registration_status": "open",
+      "eligibility": "Solo applicants and teams of up to 4. The organizer welcomes students, researchers, industry engineers, and builders from varied backgrounds. Applicants unable to attend may submit code for execution on event robots.",
+      "hardware_or_stack": "Organizer-provided track hardware includes drones, humanoids, quadrupeds, industrial arms, and multi-robot systems. Track-specific hardware is allocated to selected teams.",
+      "prize_pool": "Unspecified",
+      "last_verified": "2026-12-16",
+      "notes": "Selected teams work with organizers remotely before the event. In-person participation is selective; remote robot execution is offered for teams that cannot be hosted."
+    },
+    {
+      "id": "robosg-embodied-ai-2027",
+      "name": "Singapore Embodied AI Challenge for Manufacturing · RoboSG! 2027",
+      "region": "Global",
+      "format": "hybrid",
+      "category": [
+        "robotics",
+        "embodied-ai",
+        "robot-manipulation",
+        "simulation-to-real"
+      ],
+      "url": "https://nrp.gov.sg/SGEAIchallenge/",
+      "location": "Online simulation; Singapore onsite finals",
+      "event_dates": "Simulation 2026-10-01 to 2026-12-30; onsite finals 2027-03-20",
+      "registration_window": "Register-interest deadline not announced. Simulation submission deadline 2026-12-30 12:00 SGT.",
+      "registration_status": "interest_only",
+      "eligibility": "Universities, research labs, companies, independent groups, and individual participants may register interest. Overseas finalist travel subsidy may be available under organizer rules.",
+      "hardware_or_stack": "Online simulation platform. Galbot is the required robot platform; finalists receive organizer-provided robot hardware and some compute support.",
+      "prize_pool": "SGD 88,000 total cash prizes",
+      "last_verified": "2026-12-16",
+      "notes": "This is a robotics competition rather than a timed hackathon. Registration deadline has not been announced; the simulation phase is already underway."
+    },
+    {
+      "id": "hack-and-roll-2027",
+      "name": "Hack&Roll 2027",
+      "region": "Global",
+      "format": "in-person",
+      "category": [
+        "hardware",
+        "creative",
+        "student-hackathon",
+        "physical-computing"
+      ],
+      "url": "https://hacknroll.nushackers.org/",
+      "location": "NUS, Singapore",
+      "event_dates": "2027-01-16 to 2027-01-17",
+      "registration_window": "Applications will open soon; deadline not announced.",
+      "registration_status": "opening_soon",
+      "eligibility": "International applicants are welcome. Students and builders can participate; graduate students may participate but are not prize-eligible under the FAQ.",
+      "hardware_or_stack": "24-hour open-theme build. Hardware projects are allowed; no specific kit inventory is promised.",
+      "prize_pool": "Unspecified",
+      "last_verified": "2026-12-16",
+      "notes": "Free for admitted participants. No travel, visa, or accommodation support."
+    },
+    {
+      "id": "global-game-jam-2027",
+      "name": "Global Game Jam 2027 · Singapore site",
+      "region": "Global",
+      "format": "hybrid",
+      "category": [
+        "game-development",
+        "hardware",
+        "physical-computing",
+        "creative"
+      ],
+      "url": "https://globalgamejam.org/jam-sites/2027/ggj-singapore-2027",
+      "location": "Singapore site and Discord online participation",
+      "event_dates": "2027-01-29 to 2027-01-31",
+      "registration_window": "Singapore site registration closes 2027-01-29 17:00 SGT.",
+      "registration_status": "open",
+      "eligibility": "Global Game Jam participants. Ages 18+; ages 16–17 may participate with guardian consent under the Singapore site rules.",
+      "hardware_or_stack": "Game jam; the Singapore site welcomes board games, hardware games, and alternative controllers. No hardware kit is promised.",
+      "prize_pool": "Unspecified",
+      "last_verified": "2026-12-16",
+      "notes": "Global jam dates are 2027-01-25 to 2027-01-31. Hardware is optional."
+    },
+    {
+      "id": "utra-hack-days-2027",
+      "name": "UTRA Hack Days 2027",
+      "region": "Global",
+      "format": "in-person",
+      "category": [
+        "robotics",
+        "hardware",
+        "student-hackathon"
+      ],
+      "url": "https://hackathon.utra.ca/",
+      "location": "University of Toronto, Toronto, Canada",
+      "event_dates": "2027-01-30",
+      "registration_window": "MLH application portal is live; organizer FAQ says application dates will be announced soon.",
+      "registration_status": "unverified",
+      "eligibility": "Currently enrolled university or high-school students. Official FAQ explicitly welcomes international participants.",
+      "hardware_or_stack": "One-day hands-on robotics build with mentors and workshops. No specific kit inventory is published.",
+      "prize_pool": "Unspecified",
+      "last_verified": "2026-12-16",
+      "notes": "Free and in-person. No travel reimbursement or accommodation support. Application status wording differs between the event FAQ and linked MLH portal."
+    },
+    {
+      "id": "hackster-junk-drawer-2026",
+      "name": "Hackster Junk Drawer Competition 2026",
+      "region": "Global",
+      "format": "online",
+      "category": [
+        "hardware",
+        "games",
+        "creative",
+        "maker-contest"
+      ],
+      "url": "https://www.hackster.io/contests/junkdrawer26",
+      "location": "Online",
+      "event_dates": "Submission period through 2027-01-10",
+      "registration_window": "Project submission deadline 2027-01-10 23:59 PT.",
+      "registration_status": "open",
+      "eligibility": "Age 18+ or age of majority. Rules exclude Belarus, Cuba, Iran, North Korea, Russia, Russian-controlled Ukraine, and Syria; mainland China is not listed among excluded countries. Sanctions screening applies.",
+      "hardware_or_stack": "Any eligible physical project. Entry needs a public project page with BOM, instructions, images, and relevant files.",
+      "prize_pool": "Three category awards, approximately USD 500 value each",
+      "last_verified": "2026-12-16",
+      "notes": "Project must have been created in 2026 or significantly updated in 2026 with those changes documented. Categories include Game & Fame, Light It Up, and Make Some Noise."
+    },
+    {
+      "id": "tindie-ai-hardware-2026",
+      "name": "Tindie AI Hardware Creative Challenge 2026",
+      "region": "Global",
+      "format": "online",
+      "category": [
+        "hardware",
+        "ai",
+        "robotics",
+        "maker-contest"
+      ],
+      "url": "https://www.tindie.com/campaigns/ai-hardware-2026/",
+      "location": "Online",
+      "event_dates": "Submission period through 2027-01-31",
+      "registration_window": "Registration and entry deadline 2027-01-31 PT.",
+      "registration_status": "open",
+      "eligibility": "Open worldwide where local law permits; any hardware brand or source.",
+      "hardware_or_stack": "A working physical AI prototype and public project report. Existing projects must show substantial improvements made during the contest.",
+      "prize_pool": "USD 2,500 total plus limited PCBWay manufacturing coupons",
+      "last_verified": "2026-12-16",
+      "notes": "Asynchronous project challenge, not a weekend hackathon. Simple resubmission of an old project is not eligible."
+    },
+    {
+      "id": "sustain-the-system-2027",
+      "name": "Sustain the System · Nordic Semiconductor",
+      "region": "Global",
+      "format": "online",
+      "category": [
+        "hardware",
+        "edge-ai",
+        "iot",
+        "sustainability"
+      ],
+      "url": "https://www.hackster.io/contests/sustain-the-system",
+      "location": "Online",
+      "event_dates": "Submission period through 2027-04-25",
+      "registration_window": "Project submission deadline 2027-04-25 23:59 PT.",
+      "registration_status": "open",
+      "eligibility": "Age 18+ or age of majority. Rules exclude Belarus, Cuba, Iran, North Korea, Russia, Ukraine, and Syria; mainland China is not listed among excluded countries.",
+      "hardware_or_stack": "Nordic nRF54LM20 DK and Bluetooth are required. Free-board request window ended 2026-10-25; entrants need their own board.",
+      "prize_pool": "USD 3,000 Best Solution plus category awards",
+      "last_verified": "2026-12-16",
+      "notes": "Themes include predictive maintenance, infrastructure, water, wildlife, and sustainability."
+    },
+    {
+      "id": "ai-hardware-design-league-2027",
+      "name": "AI Hardware Design League 2027",
+      "region": "Global",
+      "format": "online",
+      "category": [
+        "hardware-design",
+        "fpga",
+        "semiconductor",
+        "student-competition"
+      ],
+      "url": "https://csm.arizona.edu/AIHDL",
+      "location": "Online",
+      "event_dates": "2027-01-14 to 2027-04-08",
+      "registration_window": "Registration closes 2026-12-18.",
+      "registration_status": "open",
+      "eligibility": "Global high-school, community-college, and university students. Registration is free. Undergraduate teams compete in the Upper Division.",
+      "hardware_or_stack": "AI-assisted Verilog and FPGA chip-design league; weekly mentor meetings and project work.",
+      "prize_pool": "Unspecified",
+      "last_verified": "2026-12-16",
+      "notes": "Long-form chip-design league rather than a physical-prototype hackathon."
+    },
+    {
+      "id": "yai-singapore-2027",
+      "name": "YAI Singapore Youth AI Hackathon 2027",
+      "region": "Global",
+      "format": "hybrid",
+      "category": [
+        "ai",
+        "robotics",
+        "smart-devices",
+        "student-hackathon"
+      ],
+      "url": "https://yai.sg/",
+      "location": "Online projects; Singapore Demo Weekend",
+      "event_dates": "Projects due 2027-01-09; Demo Weekend 2027-01-31",
+      "registration_window": "Registration closes 2027-01-02 23:59 SGT.",
+      "registration_status": "open",
+      "eligibility": "Students worldwide ages 7-24; university division is ages 18-24. Teams of 1-4.",
+      "hardware_or_stack": "AI Robotics & Smart Devices track accepts robots, simulation, phones, cardboard, and kits. Hardware is optional.",
+      "prize_pool": "SGD 35,550 in prizes",
+      "last_verified": "2026-12-16",
+      "notes": "Fee SGD 68 per student; fee-waiver places are available. Demo Weekend is in Singapore."
+    },
+    {
+      "id": "world-robot-league-2027",
+      "name": "World Robot League 2027 · RoboRAVE Korea Open",
+      "region": "Global",
+      "format": "in-person",
+      "category": [
+        "robotics",
+        "hardware",
+        "robot-sports",
+        "international-competition"
+      ],
+      "url": "https://worldrobotleague.net/",
+      "location": "Goyang, South Korea",
+      "event_dates": "2027-02-19 to 2027-02-21",
+      "registration_window": "Registration closes 2026-12-21.",
+      "registration_status": "open",
+      "eligibility": "International teams accepted. English rules and visa invitation letters are available. Most events use age divisions; the humanoid relay is open regardless of age or nationality.",
+      "hardware_or_stack": "Robot events include humanoid battles, robot Othello, curling, soccer, AI strategy, and autonomous challenges. Check individual event rules for hardware requirements.",
+      "prize_pool": "Unspecified",
+      "last_verified": "2026-12-16",
+      "notes": "Paid event. Fees vary by event and duration; accommodation is separate. Robot tournament, not a hackathon."
+    },
+    {
+      "id": "mit-ai-maker-hackathon-2027",
+      "name": "AI-Augmented Maker Hackathon · MIT CSAIL",
+      "region": "North America",
+      "format": "in-person",
+      "category": [
+        "hardware",
+        "digital-fabrication",
+        "ai",
+        "makeathon"
+      ],
+      "url": "https://hcie.csail.mit.edu/ai-maker-hackathon/",
+      "location": "MIT CSAIL, Cambridge, MA",
+      "event_dates": "2027-01-20 to 2027-01-22",
+      "registration_window": "Advance application required; deadline not published.",
+      "registration_status": "unverified",
+      "eligibility": "Application form permits non-MIT academic status, but the organizer does not explicitly state international eligibility.",
+      "hardware_or_stack": "AI-assisted design, 3D CAD, and physical prototyping; Bambu Lab and MIT MGAIC prizes.",
+      "prize_pool": "Unspecified",
+      "last_verified": "2026-12-16",
+      "notes": "In-person 48-hour maker hackathon with limited capacity. Confirm external and international eligibility before travel."
+    },
+    {
+      "id": "hacklab-robotics-berlin-2027",
+      "name": "AI × Robotics Hackathon #3 · HackLab",
+      "region": "Europe",
+      "format": "in-person",
+      "category": [
+        "robotics",
+        "hardware",
+        "physical-ai"
+      ],
+      "url": "https://luma.com/raz2cujk",
+      "location": "CIC Berlin, Germany",
+      "event_dates": "2027-03-13 to 2027-03-14",
+      "registration_window": "Applications open; selection required; deadline not published.",
+      "registration_status": "open",
+      "eligibility": "Application-based admission. Nationality and residence rules are not stated on the organizer page.",
+      "hardware_or_stack": "Partner companies bring robotics hardware, models, and real-world challenges.",
+      "prize_pool": "Unspecified",
+      "last_verified": "2026-12-16",
+      "notes": "Organizer-hosted application page is live. Confirm international eligibility before travel."
+    },
+    {
+      "id": "hacklab-geia-munich-2027",
+      "name": "HackLab × GEIA Physical AI Hackathon",
+      "region": "Europe",
+      "format": "in-person",
+      "category": [
+        "robotics",
+        "hardware",
+        "physical-ai"
+      ],
+      "url": "https://luma.com/n1lwraai",
+      "location": "Munich, Germany",
+      "event_dates": "2027-05-13 to 2027-05-14",
+      "registration_window": "Applications open; selection required; deadline not published.",
+      "registration_status": "open",
+      "eligibility": "Application-based admission. Nationality and residence rules are not stated on the organizer page.",
+      "hardware_or_stack": "Partner companies bring robotics hardware, models, and real-world challenges.",
+      "prize_pool": "Unspecified",
+      "last_verified": "2026-12-16",
+      "notes": "Organizer-hosted application page is live. Confirm international eligibility before travel."
+    },
+    {
+      "id": "hard-mode-2026",
+      "name": "HARD MODE: The MIT Hardware x AI Hackathon",
+      "region": "North America",
+      "format": "in-person",
+      "category": [
+        "hardware",
+        "ai",
+        "hmi",
+        "wearables"
+      ],
+      "url": "https://hardmode.media.mit.edu/",
+      "location": "Cambridge, MA (MIT Media Lab)",
+      "event_dates": "2026-03-06 to 2026-03-08",
+      "registration_window": "2026 edition ended; future edition not announced.",
+      "registration_status": "ended",
+      "eligibility": "Adults 18+; open to students, professionals, and hardware and AI enthusiasts. Teams of 4-6.",
+      "hardware_or_stack": "Basic electronics, development boards, sensors, and fabrication resources. Specific allocations were not published.",
+      "prize_pool": "Six track awards of USD 500 per winning team; separate investment opportunity subject to its terms.",
+      "last_verified": "2026-12-16",
+      "notes": "The organizer site currently describes the 2026 edition only. Do not infer a 2027 date from the waitlist."
     }
   ]
 }
