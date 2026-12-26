@@ -3,6 +3,8 @@
 
 from __future__ import annotations
 
+from datetime import datetime, date
+from urllib.parse import urlsplit
 import json
 import re
 import sys
@@ -25,7 +27,7 @@ REQUIRED_EVENT_FIELDS = {
     "hardware_or_stack",
     "prize_pool",
     "last_verified",
-    "notes",
+    "notes", "travel", "deadlines",
 }
 
 ALLOWED_REGIONS = {"China", "North America", "Europe", "Global"}
@@ -96,6 +98,34 @@ def validate() -> int:
         url = str(event.get("url", ""))
         if not (url.startswith("https://") or url.startswith("http://")):
             errors.append(f"{prefix} ({eid}): url must start with http:// or https://, got {url!r}")
+
+        travel = event.get("travel", {})
+        if not isinstance(travel, dict):
+            errors.append(f"{eid}: invalid travel object")
+            continue
+        policy = travel.get("status")
+        if policy not in {"grant", "capped", "none", "hospitality", "award", "online", "unknown"}:
+            errors.append(f"{eid}: invalid travel status")
+        if policy not in ("online", "unknown") and not all(travel.get(f) for f in ("zh", "en", "source")):
+            errors.append(f"{eid}: travel claims require bilingual notes and a source")
+        for link in (event.get("apply_url"), event.get("rules_url"), travel.get("source")):
+            if link and (urlsplit(link).scheme != "https" or not urlsplit(link).hostname):
+                errors.append(f"{eid}: expected an HTTPS link")
+        deadlines = event.get("deadlines")
+        if not isinstance(deadlines, list):
+            errors.append(f"{eid}: expected deadlines array")
+            continue
+        for item in deadlines:
+            try:
+                at = item["at"]
+                if item["type"] not in ("priority", "board", "application", "submission"):
+                    raise ValueError
+                if DATE_RE.fullmatch(at):
+                    date.fromisoformat(at)
+                elif datetime.fromisoformat(at).tzinfo is None:
+                    raise ValueError
+            except (ValueError, KeyError, TypeError):
+                errors.append(f"{eid}: invalid deadline {item!r}")
 
         lv = str(event.get("last_verified", ""))
         if not DATE_RE.match(lv):

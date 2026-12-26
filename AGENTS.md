@@ -35,6 +35,8 @@ Each entry in `events` must preserve the following fields:
 - `last_verified`: `YYYY-MM-DD`
 - `notes`: Concise factual caveats (e.g., signup button behavior, travel coverage, anti-bot fetch notes)
 
+Schema 1.1 also requires `deadlines` (array of {type, at}, date-only local to the organizer or ISO timestamps with offsets) and `travel` ({status, source, en, zh}). Use `capped`, `grant`, `none`, `hospitality`, `award`, `online` or `unknown`. Provide evidence and bilingual notes for claims beyond unknown or online. Optional display fields include `featured`, `watch`, `display_name`, `location_zh`, `brief`, `start_date`, `apply_url` and `rules_url`.
+
 ## 4. Known Scraping / Access Quirks
 - `devpost.com`, `makemit.org`, `hack.osu.edu`, and `seeedstudio.com/blog` frequently return HTTP `403` to automated `curl`/fetch clients. Use GitHub repository metadata, official mirrors, or browser inspection when researching those events.
 - `hackjunction.com`, `hackmit.org`, and `gallery.adventure-x.cn` are client-rendered SPAs; plain HTML fetches only return shell markup.

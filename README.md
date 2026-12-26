@@ -7,8 +7,8 @@
 **A source-linked tracker for hardware, robotics, and physical-computing events.**
 **追踪硬件、机器人与实体计算赛事，关键信息均链接至官方来源。**
 
-[![Last verified](https://img.shields.io/badge/Last_verified-2026--12--16-16A085?style=flat-square)](data/hackathons.json)
-[![Events](https://img.shields.io/badge/Events-33-2563EB?style=flat-square)](data/hackathons.json)
+[![Last verified](https://img.shields.io/badge/Last_verified-2026--12--26-16A085?style=flat-square)](data/hackathons.json)
+[![Events](https://img.shields.io/badge/Events-52-2563EB?style=flat-square)](data/hackathons.json)
 [![Data validation](https://img.shields.io/badge/Data-validated-7C3AED?style=flat-square)](scripts/validate_data.py)
 [![License: MIT](https://img.shields.io/badge/License-MIT-444444?style=flat-square)](LICENSE)
 
@@ -24,46 +24,44 @@ This radar tracks public event facts, including dates, registration windows, for
 
 ## Current opportunities · 当前机会
 
-The table is sorted by the next published deadline or event date. Confirm details on the organizer page before applying or booking travel.
+**[Browse the bilingual radar · 浏览中英双语赛事雷达](https://alexdrives.github.io/hardware-hackathon-radar/)**
 
-下表按最近的报名截止或活动日期排序。报名或安排行程前，请再查阅主办方页面。
+Filter by travel support, format, region or status. Save a shortlist on this device. Exact times below use UTC+8. Date-only deadlines follow the organizer’s calendar. This snapshot includes project submissions as well as applications.
 
-| Deadline / 截止 | Event / 活动 | Format / 形式 | Eligibility and hardware / 资格与硬件 |
-| --- | --- | --- | --- |
-| Dec 18, 2026 | [AI Hardware Design League 2027](https://csm.arizona.edu/AIHDL) | Online league / 线上联赛 | Free for students worldwide; Verilog and FPGA design.<br>全球学生免费参加，内容为 Verilog 与 FPGA 芯片设计。 |
-| Dec 20, 2026 | [Singapore AUV Challenge](https://sauvc.org/) | In person / 线下 | International teams; a working autonomous underwater vehicle and qualification video are required.<br>接受国际队伍，需已有可工作的自主水下机器人并提交资格视频。 |
-| Dec 21, 2026 | [World Robot League · RoboRAVE Korea Open](https://worldrobotleague.net/) | In person / 线下 | International registration; age divisions and equipment requirements vary by event.<br>接受国际报名，各项目的年龄组和设备要求不同。 |
-| Dec 22, 2026 | [Robotics’ First Exam](https://roboticsfirstexam.com/apply) | Hybrid / 混合 | Solo or teams up to four; remote submissions can run on event robots.<br>个人或最多四人组队；远程提交代码可由主办方在赛事机器人上运行。 |
-| Dec 30, 2026 | [RoboSG! 2027 Embodied AI Challenge](https://nrp.gov.sg/SGEAIchallenge/) | Online simulation + onsite final / 线上仿真与线下决赛 | Individuals and independent teams may register interest; finalists receive Galbot hardware.<br>个人和独立团队可登记兴趣，入围队伍由主办方提供 Galbot 机器人。 |
-| Jan 2, 2027 | [YAI Singapore Youth AI Hackathon](https://yai.sg/) | Online + onsite demo / 线上开发与线下展示 | Students worldwide, ages 7–24; robotics and smart-device track.<br>面向全球 7–24 岁学生，设机器人与智能设备方向。 |
-| Jan 10, 2027 | [Hackster Junk Drawer Competition](https://www.hackster.io/contests/junkdrawer26) | Online contest / 线上作品赛 | Age 18+; mainland China is not on the excluded-country list. Requires a documented physical project.<br>年满 18 岁；中国大陆不在排除地区名单中。需提交有完整文档的实体作品。 |
-| Jan 10, 2027 | [Emotion in Motion](https://www.hackster.io/contests/emotion-in-motion) | Online contest / 线上作品赛 | Arduino UNO R4 WiFi required; free-board requests close this day.<br>必须使用 Arduino UNO R4 WiFi，免费开发板申请同日截止。 |
-| Jan 16–17, 2027 | [Hack&Roll](https://hacknroll.nushackers.org/) | In person, Singapore / 新加坡线下 | International students may apply; free for admitted hackers. Applications opening soon.<br>欢迎国际学生申请，录取者免费参加，申请即将开放。 |
-| Jan 22–24, 2027 | [Robotics’ First Exam](https://roboticsfirstexam.com/) | In person, San Francisco / 旧金山线下 | Robotics tracks include arms, humanoids, quadrupeds, drones, and multi-robot systems.<br>机器人赛道包括机械臂、人形、四足、无人机和多机器人系统。 |
-| Jan 29–31, 2027 | [Global Game Jam · Singapore](https://globalgamejam.org/jam-sites/2027/ggj-singapore-2027) | Hybrid / 混合 | Worldwide jam with online participation; hardware games and alternative controllers are welcome.<br>全球参与，可线上参加；欢迎硬件游戏和替代控制器。 |
-| Jan 30, 2027 | [UTRA Hack Days](https://hackathon.utra.ca/) | In person, Toronto / 多伦多线下 | International university and high-school students are welcome. Application portal and FAQ differ on status.<br>欢迎国际大学生和中学生。申请入口与 FAQ 对开放状态的说明不一致。 |
-| Jan 31, 2027 | [Tindie AI Hardware Creative Challenge](https://www.tindie.com/campaigns/ai-hardware-2026/) | Online contest / 线上作品赛 | Open worldwide; requires a working physical AI prototype and substantial new work.<br>全球开放，需提交可工作的实体 AI 原型和比赛期间完成的实质性新工作。 |
-| Feb 12–14, 2027 | [TreeHacks](https://treehacks.com/) | In person, Stanford / 斯坦福线下 | Global undergraduate and graduate applicants; AI Edge track and regional travel-support limits.<br>接受全球本科生和研究生申请，设 AI Edge 方向，差旅支持有地区额度限制。 |
-| Feb 13–14, 2027 | [MakeUofT](https://makeuoft.ca/) | In person, Toronto / 多伦多线下 | Post-secondary students aged 17+; hardware lending and mentors. International eligibility is not explicit.<br>面向 17 岁以上高等教育在读学生，提供硬件借用和导师支持；国际资格未明确。 |
-| Feb 19–21, 2027 | [World Robot League · RoboRAVE Korea Open](https://worldrobotleague.net/) | In person, South Korea / 韩国线下 | International registration; paid robot competition with visa invitation letters.<br>接受国际报名，需付费，主办方提供签证邀请函。 |
-| Mar 13–14, 2027 | [HackLab AI × Robotics #3](https://luma.com/raz2cujk) | In person, Berlin / 柏林线下 | Applications open; companies bring robotics hardware. Nationality rules are not published.<br>申请开放，合作企业提供机器人硬件；国籍资格未公布。 |
-| Apr 25, 2027 | [Sustain the System](https://www.hackster.io/contests/sustain-the-system) | Online contest / 线上作品赛 | nRF54LM20 DK and Bluetooth required; mainland China is not on the excluded-country list.<br>需使用 nRF54LM20 DK 和 Bluetooth；中国大陆不在排除地区名单中。 |
-| May 13–14, 2027 | [HackLab × GEIA Physical AI Hackathon](https://luma.com/n1lwraai) | In person, Munich / 慕尼黑线下 | Applications open; companies bring physical-AI hardware. Nationality rules are not published.<br>申请开放，合作企业提供实体 AI 硬件；国籍资格未公布。 |
-| Jun 27, 2027 | [Emotion in Motion](https://www.hackster.io/contests/emotion-in-motion) | Online contest / 线上作品赛 | Arduino UNO R4 WiFi required; mainland China is not on the excluded-country list.<br>必须使用 Arduino UNO R4 WiFi；中国大陆不在排除地区名单中。 |
+可按差旅、形式、地区和状态筛选。本机收藏不会上传。以下精确时间均为北京时间，仅标日期的以主办方当地日期为准。报名与交作品截止分别标注。
 
-The dataset also tracks past events and events whose eligibility remains unverified. Application, event, submission, and hardware-request deadlines are recorded separately.
-
-数据集还收录往届赛事和资格尚未核实的活动，并区分报名、活动、作品提交和开发板申请截止时间。
+| Event · 活动 | Deadline · 节点 | Travel · 差旅 |
+| --- | --- | --- |
+| [BoilerMake XIV](https://boilermake.org/) | Apply 报名 2026-12-28 13:00 | [Self-funded 自理](https://boilermake.org/) |
+| [BK7258 Maker Challenge](https://oshwhub.com/activities/bk7258) | Submit 投稿 2026-12-31 | Online 线上 |
+| [MIT Reality Hack 2027](https://www.realityhackatmit.com/) | Apply 报名 2026-12-31 12:59 | [Conditional 资助申请](https://www.realityhackatmit.com/faqs) |
+| [YAI Singapore 2027](https://yai.sg/) | Apply 报名 2027-01-02 23:59 / Submit 投稿 2027-01-09 23:59 | [Self-funded 自理](https://yai.sg/faq/) |
+| [Infineon Boss Battle](https://www.hackster.io/contests/infineon-boss-battle) | Submit 投稿 2027-01-04 15:59 | Online 线上 |
+| [Emotion in Motion](https://www.hackster.io/contests/emotion-in-motion) | Board 申请板卡 2027-01-11 15:59 / Submit 投稿 2027-06-28 14:59 | Online 线上 |
+| [Junk Drawer Competition](https://www.hackster.io/contests/junkdrawer26) | Submit 投稿 2027-01-11 15:59 | Online 线上 |
+| [HackIllinois 2027](https://hackillinois.org/) | Priority 优先 2027-01-15 / Apply 报名 2027-01-29 | [Capped 限额补贴](https://hackillinois.org/travel) |
+| [JLCEDA Desktop AI](https://oshwhub.com/activities/desktop) | Submit 投稿 2027-01-15 | Online 线上 |
+| [Hacklytics 2027](https://hacklytics.io/) | Apply 报名 2027-01-20 | [Meals 食宿信息](https://hacklytics.io/) |
+| [MakeUofT 2027](https://makeuoft.ca/) | Apply 报名 2027-01-22 12:59 | Unconfirmed 待核实 |
+| [Tindie AI Hardware](https://www.tindie.com/campaigns/ai-hardware-2026/) | Submit 投稿 2027-02-01 15:59 | Online 线上 |
+| [JLCEDA AI Hardware Tools](https://oshwhub.com/activities/ai-hardware-tool-ecosystem) | Submit 投稿 2027-02-12 | [Award ceremony 仅领奖](https://oshwhub.com/activities/ai-hardware-tool-ecosystem) |
+| [JLCEDA New Year PCB](https://oshwhub.com/activities/xiyangyang) | Apply 报名 2027-02-14 / Submit 投稿 2027-02-15 | Online 线上 |
+| [Sustain the System](https://www.hackster.io/contests/sustain-the-system) | Submit 投稿 2027-04-26 14:59 | Online 线上 |
+| [TreeHacks 2027](https://treehacks.com/) | Check portal 查看入口 | [Capped 限额补贴](https://treehacks.com/) |
+| [UTRA Hack Days 2027](https://hackathon.utra.ca/) | Check portal 查看入口 | [Self-funded 自理](https://hackathon.utra.ca/index.html) |
+| [MIT AI Maker Hackathon](https://hcie.csail.mit.edu/ai-maker-hackathon/) | Check portal 查看入口 | Unconfirmed 待核实 |
+| [HackLab Berlin](https://luma.com/raz2cujk) | Check portal 查看入口 | Unconfirmed 待核实 |
+| [HackLab Munich](https://luma.com/n1lwraai) | Check portal 查看入口 | Unconfirmed 待核实 |
+| [MIT iQuHACK 2027](https://iquhack.mit.edu/) | Check portal 查看入口 | Online 线上 |
+| [Global Hack Week · Beginners](https://ghw.mlh.com/events/beginners-week2) | Check portal 查看入口 | Online 线上 |
+| [Global Hack Week · Agents](https://ghw.mlh.com/events/agents) | Check portal 查看入口 | Online 线上 |
 
 ## Eligibility notes · 资格说明
 
-- **Autodesk University 2027 Product** and **Infineon Boss Battle** have active pages, but their rules exclude mainland China. [Autodesk rules](https://www.hackster.io/contests/autodesk-university-2027-product/rules) · [Infineon rules](https://www.hackster.io/contests/infineon-boss-battle/rules)
-- **MakeUofT**, **MIT CSAIL AI-Augmented Maker Hackathon**, and the two **HackLab** events do not state international eligibility on the pages reviewed. Verify with organizers before travel.
-- **MIT Reality Hack 2027** has not been announced. The dataset records the completed 2026 edition only. [Official site](https://www.realityhackatmit.com/)
-
-- **Autodesk University 2027 Product** 和 **Infineon Boss Battle** 页面仍开放，但官方规则排除中国大陆报名。[Autodesk 规则](https://www.hackster.io/contests/autodesk-university-2027-product/rules) · [Infineon 规则](https://www.hackster.io/contests/infineon-boss-battle/rules)
-- **MakeUofT**、**MIT CSAIL AI-Augmented Maker Hackathon** 和两场 **HackLab** 活动的页面没有说明国际报名资格。出行前请向主办方核实。
-- **MIT Reality Hack 2027** 尚未公布，数据集中仅记录已结束的 2026 届。[官方网站](https://www.realityhackatmit.com/)
+- [Infineon Boss Battle rules](https://www.hackster.io/contests/infineon-boss-battle/rules) do not list mainland China. / 该比赛的参赛地区名单不含中国大陆。
+- Confirm international entry with MakeUofT, MIT AI Maker and HackLab before booking. / 以上活动未明确境外高校资格，请先向主办方核实。
+- Travel awards are conditional. Check the original policy, opt-in deadlines and origin limits. / 资助不等于全额报销，注意申请时间、出发地和资格要求。
+- [HackIllinois travel](https://hackillinois.org/travel) requires opting in during registration. [Reality Scholars](https://www.realityhackatmit.com/faqs) details follow admission. / 前者报名时需勾选，后者录取后公布资助细则。
 
 ## Past-event references · 往届案例
 
